@@ -61,7 +61,7 @@ h2,h3,h4{font-family:var(--serif-t);font-weight:400;line-height:1.2}
 
 /* ===== portada ===== */
 .portada{padding:5.5rem 0 3rem;position:relative}
-.portada:before{content:"";position:absolute;left:50%;top:-10rem;width:60rem;height:30rem;transform:translateX(-50%);background:radial-gradient(closest-side,color-mix(in srgb,var(--lamp) 14%,transparent),transparent);pointer-events:none}
+.portada:before{content:"";position:absolute;left:50%;top:-10rem;width:min(60rem,100vw - 2rem);height:30rem;transform:translateX(-50%);background:radial-gradient(closest-side,color-mix(in srgb,var(--lamp) 14%,transparent),transparent);pointer-events:none}
 .portada .sobre{font-family:var(--mono);font-size:.78rem;color:var(--lamp);letter-spacing:.08em;text-transform:uppercase}
 .portada h1{font-family:var(--serif-t);font-weight:400;font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.04;margin:.6rem 0 1rem;letter-spacing:-.01em}
 .portada .lede{font-size:1.3rem;color:var(--ink-soft);max-width:38rem;margin:0}
@@ -415,5 +415,6 @@ ponerTema(guardado === 'claro' ? 'claro' : 'oscuro');
 if (location.hash && document.getElementById(location.hash.slice(1))?.classList.contains('ficha')) abrir(location.hash.slice(1));
 })();
 </script>
+<script src="/comentarios.js" data-pieza="mentes-brillantes" data-modo="app" defer></script>
 </body>
 </html>
